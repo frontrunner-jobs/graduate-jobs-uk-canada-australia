@@ -2,7 +2,7 @@
 
 Open graduate, junior and intern roles in the United Kingdom, Canada and Australia, one table per country. Posted in the last 14 days, from company career sites and job boards. **431 roles** right now.
 
-Last updated: 2026-12-17 12:36:42 UTC
+Last updated: 2026-12-17 13:26:55 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=graduate-jobs-uk-canada-australia). Each link opens the job on Frontrunner Jobs, where you can read the full description and apply. Pay is shown as the employer states it, where it states one.
 
@@ -73,6 +73,7 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Ecosio | Junior Sales Representative - German Speaker (f/m/d) | Austria · Germany · Spain · United Kingdom · Italy · Hungary · Croatia · Portugal | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/ecosio-junior-sales-representative-german-speaker-f-m-d-1m1fk?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | By Pariah | Junior Operations Coordinator | London, United Kingdom | £28,000 – £32,000 a year | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/by-pariah-junior-operations-coordinator-1r9b8?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Medik8 | Junior Packaging Technologist | Aylesbury, United Kingdom | £35,000 – £40,000 a year | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/medik8-junior-packaging-technologist-1r9ba?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
+| CoW Protocol | Junior Software/Data Engineer | Germany · Italy · Portugal · United Kingdom | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/cow-protocol-junior-software-data-engineer-1sow5?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Strategic Staffing Solutions | Client FIX Integration Specialist I Join leading global investment bank! | London, United Kingdom | £525 a day | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/strategic-staffing-solutions-client-fix-integration-specialist-i-join-leading-global-investment-1r13x?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | CSL | Legal Counsel EMEA | Seqirus, United Kingdom | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/csl-legal-counsel-emea-1rgxa?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Pliant | Junior Debt Collections Manager (m/f/d) | London, United Kingdom | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/pliant-junior-debt-collections-manager-m-f-d-1r3ju?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
@@ -159,12 +160,12 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Advanced Resource Managers Limited | Junior Data Scientist | Slough, United Kingdom | £360 a day | 2026-12-14 | [View and apply](https://jobsfrontrunner.com/jobs/advanced-resource-managers-limited-junior-data-scientist-1pypt?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | N.P.A | Junior Network Operations Engineer (NOC/BAU) | London, United Kingdom | £40,000 – £70,000 a year | 2026-12-14 | [View and apply](https://jobsfrontrunner.com/jobs/n-p-a-junior-network-operations-engineer-noc-bau-1qkez?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Reset Health | Experienced / Specialist Dietitian | London, United Kingdom | £50,000 a year | 2026-12-14 | [View and apply](https://jobsfrontrunner.com/jobs/reset-health-experienced-specialist-dietitian-1pwmh?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
-| JUBEL | Summer Internship | Bristol, United Kingdom · Glasgow, United Kingdom · Edinburgh, United Kingdom | £480 a week | 2026-12-14 | [View and apply](https://jobsfrontrunner.com/jobs/jubel-2027-summer-internship-bristol-1q76m?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 
 ### Canada (150)
 
 | Company | Role | Place | Pay | Posted | Link |
 | --- | --- | --- | --- | --- | --- |
+| Amgen | Global Medical Affairs Graduate Intern | Ontario, Canada · Toronto, Canada | - | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/amgen-global-medical-affairs-graduate-intern-1s3ha?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Jobgether | Trade Surveillance Analyst II | Canada | - | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/jobgether-trade-surveillance-analyst-ii-1so4h?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Canadian National Railway | Intern-Business Analyst - Commercial and Supply Chain - Indigenous | Montreal HQ, Canada · Montreal, Canada | C$23 – C$31 an hour | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/canadian-national-railway-intern-business-analyst-commercial-and-supply-chain-indigenous-1smf4?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Jayveer Enterprise Ltd. | General Construction Supervisor (NOC 72021) | Surrey, Canada | C$43 an hour | 2026-12-17 | [View and apply](https://jobsfrontrunner.com/jobs/jayveer-enterprise-ltd-general-construction-supervisor-noc-72021-1smbd?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
@@ -314,7 +315,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Small Hands, Big Hearts Daycare | Early childhood educator (ece) - level 2 | Westlock, Canada | C$21 – C$24 an hour | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/small-hands-big-hearts-daycare-early-childhood-educator-ece-level-2-1s2of?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Scotiabank | Wealth Management - Financial Planner Internship/Co-op - Summer 2027 - Québec Region | Abbotsford, Canada | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/scotiabank-wealth-management-financial-planner-internship-co-op-summer-2027-1soeb?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Papa John’s Pizza | Pizza Cook | Fredericton, Canada | - | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/papa-john-s-pizza-pizza-cook-1smc3?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
-| Vinodbala Sekhri | Caregiver | Vancouver, Canada | C$25 – C$28 an hour | 2026-12-15 | [View and apply](https://jobsfrontrunner.com/jobs/vinodbala-sekhri-caregiver-1smbu?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 
 ### Australia (131)
 
