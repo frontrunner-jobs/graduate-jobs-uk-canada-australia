@@ -2,7 +2,7 @@
 
 Open graduate, junior and intern roles in the United Kingdom, Canada and Australia, one table per country. Posted in the last 14 days, from company career sites and job boards. **450 roles** right now.
 
-Last updated: 2026-12-30 19:32:33 UTC
+Last updated: 2026-12-31 06:21:21 UTC
 
 Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&utm_medium=readme&utm_campaign=graduate-jobs-uk-canada-australia). Each link opens the job on Frontrunner Jobs, where you can read the full description and apply. Pay is shown as the employer states it, where it states one.
 
@@ -13,6 +13,7 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Stantec UK | Degree Apprentice Structural Engineer | Bristol, United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/stantec-uk-degree-apprentice-structural-engineer-23pwe?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Stantec UK | Apprentice Urban Drainage Modeller | Edinburgh, United Kingdom · Glasgow, United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/stantec-uk-apprentice-urban-drainage-modeller-23pw9?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Stantec UK | Apprentice Digital Designer (Level 4) - Water | Redditch, United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/stantec-uk-apprentice-digital-designer-level-4-water-23pw8?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
+| Nexor | Solution Architect | Nottingham, United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/nexor-solution-architect-23pv1?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Phoenix Group | Junior HR AI Solutions Engineer | United Kingdom | £36,000 – £48,000 a year | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/phoenix-group-junior-hr-ai-solutions-engineer-23n60?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | KARL STORZ | Field Service Technician, Surgical Equipment | United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/karl-storz-field-service-technician-surgical-equipment-uk-23n6a?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Neat | Business Development Representative (BDR) | London, United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/neat-business-development-representative-bdr-london-hybrid-23n7r?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
@@ -39,7 +40,7 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Nestlé | Sustainable Sourcing Associate | Solon, United Kingdom | $64,727 – $88,403 a year | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/nestle-sustainable-sourcing-associate-23q1w?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Nestlé | Legal 1L Internship | Arlington, United Kingdom | $68 an hour | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/nestle-2027-legal-1l-internship-23q1v?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Public Sector Resourcing | Junior Operations Analyst | City Of London, United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/public-sector-resourcing-junior-operations-analyst-237lh?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
-| Tram Operations Ltd | Trainee Tram Driver | TOL Croydon, United Kingdom | £30,968 a year | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/tram-operations-ltd-trainee-tram-driver-23nkk?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
+| Tram Operations Ltd | Trainee Tram Driver | TOL Croydon, United Kingdom | £30,968 – £56,814 a year | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/tram-operations-ltd-trainee-tram-driver-23nkk?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Belmond Management Limited | Housekeeping Steward | Edinburgh, United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/belmond-management-limited-housekeeping-steward-23mk4?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Belmond Management Limited | Chef de Partie | Edinburgh, United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/belmond-management-limited-chef-de-partie-23mk3?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Belmond Management Limited | Food & Beverage Steward | Edinburgh, United Kingdom | - | 2026-12-30 | [View and apply](https://jobsfrontrunner.com/jobs/belmond-management-limited-food-beverage-steward-23mk0?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
@@ -159,7 +160,6 @@ Jobs from [Frontrunner Jobs](https://jobsfrontrunner.com/jobs?utm_source=github&
 | Addverve | Junior IT Support Technician | London, United Kingdom · Manchester, United Kingdom | - | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/addverve-junior-it-support-technician-22re0?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Funding Circle | Junior Capital Markets Operations Analyst | London, United Kingdom | - | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/funding-circle-junior-capital-markets-operations-analyst-22pot?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 | Frimley Health NHS Foundation Trust | Junior Sister/Charge Nurse - Medical Acute Dependency Unit | Frimley, United Kingdom | - | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/frimley-health-nhs-foundation-trust-junior-sister-charge-nurse-medical-acute-dependency-unit-22oze?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
-| The Chelsea Psychology Clinic | Evening and Saturday Receptionist | London, London, United Kingdom | - | 2026-12-29 | [View and apply](https://jobsfrontrunner.com/jobs/the-chelsea-psychology-clinic-evening-and-saturday-receptionist-22oy3?utm_source=github&utm_medium=api&utm_campaign=graduate-jobs-uk-canada-australia) |
 
 ### Canada (150)
 
